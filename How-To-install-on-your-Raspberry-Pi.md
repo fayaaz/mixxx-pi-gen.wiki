@@ -1,6 +1,8 @@
 You can write this image to an SD card or a USB drive. 
 With the Raspberry Pi 5 you can boot from USB as standard.
+
 For the Raspberry Pi 4/400 follow: https://www.tomshardware.com/how-to/boot-raspberry-pi-4-usb
+
 For the Raspberry Pi 3 follow: https://www.instructables.com/Booting-Raspberry-Pi-3-B-With-a-USB-Drive/
 
 The instructions below use Balena Etcher:
