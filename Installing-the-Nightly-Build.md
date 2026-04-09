@@ -1,5 +1,3 @@
-# Installing the Nightly Build
-
 This guide covers how to flash the Mixxx Pi nightly image to an SD card.
 This image is unstable and has not been tested but contains up to date versions of Debian and Mixxx. 
 
