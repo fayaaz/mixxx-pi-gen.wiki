@@ -35,16 +35,6 @@ sudo dd if=mixxx-pi.img of=/dev/sdX bs=4M status=progress conv=fsync
 
 ## First Boot Setup
 
-### Pi 3 - Important Fix (Older Images Only)
-
-If using an image older than v0.9.0 on a Pi 3:
-
-1. After flashing, open `/boot/cmdline.txt` on the SD card
-2. Remove `threadirqs` from the command line
-3. Save and eject
-
-### Initial Startup
-
 1. Insert the SD card into your Pi
 2. Connect power, monitor, keyboard, and optionally ethernet
 3. Power on - Mixxx should start automatically after ~60 seconds
