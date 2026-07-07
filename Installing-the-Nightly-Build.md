@@ -11,7 +11,7 @@ This image is unstable and has not been tested but contains up to date versions 
 ## Download the Image
 
 1. Go to the [Nightly Release](https://github.com/fayaaz/mixxx-pi-gen/releases/tag/nightly) page
-2. Download the `mixxx-pi-*.zip` file under Assets
+2. Download the `image_[date]-mixxx-pi.zip ` file under Assets
 3. Extract the `.img` file
 
 ## Flash the SD Card
